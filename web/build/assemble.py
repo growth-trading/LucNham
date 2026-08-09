@@ -3,7 +3,7 @@ import sys, os
 
 sys.stdout.reconfigure(encoding='utf-8')
 
-BASE = r"c:\Users\Admin\OneDrive\Máy tính\Lục Nhâm\web"
+BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BUILD = BASE + r"\build"
 
 def read(p):
@@ -26,13 +26,10 @@ LESSONS = [
 ]
 
 VIEW_TMPL = """<div class="page view" id="view-{id}" data-view="{id}" data-lesson="{id}" style="display:none">
-  <div class="eyebrow">{giai}</div>
   <div class="lesson-head">
-    <svg class="motif" viewBox="0 0 48 48"><use href="#icon-{id}"/></svg>
-    <div>
-      <h1 class="lesson-title">Bài {id} — {title}</h1>
-      <p class="lesson-sub">{sub}</p>
-    </div>
+    <div class="eyebrow">{giai}</div>
+    <h1 class="lesson-title">Bài {id} — {title}</h1>
+    <p class="lesson-sub">{sub}</p>
   </div>
   <div class="tabs">
     <button class="tab-btn active" data-tab="theory">Lý thuyết</button>
