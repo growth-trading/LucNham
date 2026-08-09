@@ -1,0 +1,1066 @@
+<blockquote>
+<p><em>Ghi chú phạm vi: bài này triển khai chi tiết các mục 0.1 → 0.5 của Giai đoạn 0 trong <code>Giao_Trinh_Luc_Nham.md</code>. Các khái niệm thuộc Giai đoạn 1 trở đi (Địa Bàn, Nguyệt Tướng, Thiên Bàn, Tứ Khóa...) chỉ được nhắc tên để định hướng, không triển khai sâu — tránh học vượt cấp khi nền chưa vững.</em></p>
+</blockquote>
+<hr />
+<p><a id="0-muc-tieu-bai-hoc"></a></p>
+<h2>0. Mục tiêu bài học</h2>
+<p>Sau khi hoàn thành bài học này, bạn có thể — <strong>không cần tra cứu</strong>:</p>
+<ol>
+<li>Đọc thuộc lòng theo đúng thứ tự 10 Thiên Can và 12 Địa Chi.</li>
+<li>Nói ngay Âm/Dương và Ngũ Hành của bất kỳ Can hoặc Chi nào được hỏi, trong vòng vài giây.</li>
+<li>Nói ngay quan hệ tương sinh/tương khắc giữa hai hành bất kỳ trong Ngũ Hành.</li>
+<li>Gọi tên 8 quái và phương vị Hậu Thiên Bát Quái của từng quái, không nhầm lẫn Đông/Tây/Nam/Bắc.</li>
+<li>Tự tính được Can Chi của một Ngày bất kỳ (bằng ít nhất một trong hai phương pháp được dạy), và Can Chi của một Giờ chiêm bất kỳ trong ngày đó (bằng quy tắc Ngũ Thử Độn).</li>
+<li>Phân biệt được "giờ chiêm" (giờ Chi, 12 giờ/ngày) với giờ hành chính, và quy đổi qua lại.</li>
+<li>Biết tra và đọc đúng bảng 24 tiết khí — vì đây là nền để xác định Nguyệt Tướng ở Giai đoạn 1.</li>
+</ol>
+<p>Đây là bài học <strong>công cụ</strong>, không phải bài học "triết lý". Mục tiêu không phải là hiểu sâu <em>tại sao</em> vũ trụ vận hành theo Âm Dương Ngũ Hành (đó là câu hỏi triết học Đạo gia, không phải trọng tâm ở đây), mà là đạt được <strong>phản xạ thao tác</strong> — giống như học bảng cửu chương trước khi học đại số. Nếu ở Giai đoạn 2–3 mà bạn còn phải dừng lại nhẩm "Ngọ là hành gì nhỉ", nghĩa là Giai đoạn 0 chưa xong, và mọi thứ học sau đó sẽ chậm và dễ sai gấp nhiều lần.</p>
+<hr />
+<p><a id="1-kien-thuc-nen-can-co-truoc-dieu-kien-tien-quyet"></a></p>
+<h2>1. Kiến thức nền cần có trước (điều kiện tiên quyết)</h2>
+<p>Về mặt kỹ thuật, bài học này <strong>không đòi hỏi bạn đã biết Tử Vi, Bát Tự, hay Kỳ Môn Độn Giáp trước đó</strong>. Nó là điểm bắt đầu của Tam Thức nói chung. Tuy nhiên, để học hiệu quả, nên có:</p>
+<ul>
+<li><strong>Khả năng đọc chữ Hán Việt cơ bản</strong> — không cần biết viết chữ Hán, nhưng cần quen mặt chữ và không bị "dị ứng" khi thấy các âm Hán Việt lạ (ví dụ: "Đằng Xà", "Câu Trần"...). Bài học này có ghi kèm chữ Hán nguyên gốc của Can/Chi/Quái để bạn làm quen dần, vì các cổ thư Lục Nhâm nguyên bản đều dùng chữ Hán.</li>
+<li><strong>Một cuốn lịch vạn niên</strong> (bản giấy hoặc app) có ghi rõ tiết khí — dùng để <strong>đối chiếu kết quả tự tính</strong>, không dùng để thay thế việc tự tính. Nếu bạn tra app trước rồi mới học công thức, bạn sẽ không phát triển được phản xạ.</li>
+<li><strong>Phép tính cộng trừ và chia lấy dư (mod) ở mức cơ bản</strong> — vì công thức tính Can Chi Ngày về bản chất là toán chia lấy dư trên chu kỳ 10 và chu kỳ 12. Không cần gì cao hơn lớp 6.</li>
+<li><strong>Không cần biết trước</strong> Kinh Dịch, 64 quẻ, hay Ngũ hành nạp âm — những thứ đó <strong>không</strong> thuộc phạm vi Giai đoạn 0.</li>
+</ul>
+<p>Nếu bạn đã học Tử Vi/Bát Tự trước đây, phần 0.1 và 0.2 sẽ chỉ là ôn lại — nhưng đừng bỏ qua, vì Lục Nhâm dùng lại đúng bộ Can Chi Ngũ Hành này làm nền, sai một chi tiết nhỏ ở đây sẽ kéo sai toàn bộ Tứ Khóa và Tam Truyền về sau (xem <em>Giai đoạn 1–2</em> trong giáo trình gốc).</p>
+<hr />
+<p><a id="2-noi-dung-chi-tiet"></a></p>
+<h2>2. Nội dung chi tiết</h2>
+<p><a id="01-thien-can-dia-chi"></a></p>
+<h3>0.1. Thiên Can – Địa Chi</h3>
+<h4>2.1.1. Vì sao có Thiên Can và Địa Chi</h4>
+<p>Người Trung Hoa cổ dùng hai bộ ký hiệu tuần hoàn để đếm thời gian (ngày, tháng, năm, giờ) thay vì dùng số đếm tuyến tính vô hạn như lịch phương Tây:</p>
+<ul>
+<li><strong>Thiên Can (天干)</strong> — nghĩa đen "cán/thân trời" — gồm <strong>10 ký hiệu</strong>, tượng trưng cho quy luật vận động của "khí Trời" (chu kỳ 10 ngày là "1 tuần" theo lối tính cổ, gọi là "Tuần").</li>
+<li><strong>Địa Chi (地支)</strong> — nghĩa đen "nhánh đất" — gồm <strong>12 ký hiệu</strong>, tượng trưng cho "khí Đất" và gắn với chu kỳ 12 tháng/12 giờ trong ngày.</li>
+</ul>
+<p>Khi ghép 1 Can với 1 Chi theo quy tắc <strong>Dương phối Dương, Âm phối Âm</strong> (không bao giờ Dương phối Âm), ta được các cặp gọi là <strong>Can Chi</strong> (ví dụ: Giáp Tý, Ất Sửu...). Vì 10 và 12 có ước số chung lớn nhất là 2, số tổ hợp hợp lệ không phải 10×12 = 120 mà là 10×12/2 = <strong>60 tổ hợp</strong>, lặp lại theo chu kỳ gọi là <strong>Lục Thập Hoa Giáp (六十花甲)</strong> — "60 Giáp hoa", vì tổ hợp đầu tiên và cũng là tên gọi cả chu kỳ là "Giáp Tý".</p>
+<blockquote>
+<p><strong>Cách nhớ:</strong> Can đếm theo chu kỳ 10, Chi đếm theo chu kỳ 12 — cứ mỗi Ngày (hoặc Năm) trôi qua, cả Can và Chi đều nhích lên 1 vị trí, độc lập với nhau. Vì 10 và 12 lệch pha nhau, phải sau 60 lần mới có Can và Chi cùng "gặp lại nhau" ở đúng cặp ban đầu — giống hai bánh răng cỡ khác nhau ăn khớp nhau.</p>
+</blockquote>
+<h4>2.1.2. 10 Thiên Can — bảng đầy đủ</h4>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">STT</th>
+<th style="text-align: center;">Chữ Hán</th>
+<th style="text-align: center;">Âm Hán Việt</th>
+<th style="text-align: center;">Âm/Dương</th>
+<th style="text-align: center;">Ngũ Hành</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">甲</td>
+<td style="text-align: center;">Giáp</td>
+<td style="text-align: center;">Dương</td>
+<td style="text-align: center;">Mộc</td>
+</tr>
+<tr>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">乙</td>
+<td style="text-align: center;">Ất</td>
+<td style="text-align: center;">Âm</td>
+<td style="text-align: center;">Mộc</td>
+</tr>
+<tr>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">丙</td>
+<td style="text-align: center;">Bính</td>
+<td style="text-align: center;">Dương</td>
+<td style="text-align: center;">Hỏa</td>
+</tr>
+<tr>
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">丁</td>
+<td style="text-align: center;">Đinh</td>
+<td style="text-align: center;">Âm</td>
+<td style="text-align: center;">Hỏa</td>
+</tr>
+<tr>
+<td style="text-align: center;">5</td>
+<td style="text-align: center;">戊</td>
+<td style="text-align: center;">Mậu</td>
+<td style="text-align: center;">Dương</td>
+<td style="text-align: center;">Thổ</td>
+</tr>
+<tr>
+<td style="text-align: center;">6</td>
+<td style="text-align: center;">己</td>
+<td style="text-align: center;">Kỷ</td>
+<td style="text-align: center;">Âm</td>
+<td style="text-align: center;">Thổ</td>
+</tr>
+<tr>
+<td style="text-align: center;">7</td>
+<td style="text-align: center;">庚</td>
+<td style="text-align: center;">Canh</td>
+<td style="text-align: center;">Dương</td>
+<td style="text-align: center;">Kim</td>
+</tr>
+<tr>
+<td style="text-align: center;">8</td>
+<td style="text-align: center;">辛</td>
+<td style="text-align: center;">Tân</td>
+<td style="text-align: center;">Âm</td>
+<td style="text-align: center;">Kim</td>
+</tr>
+<tr>
+<td style="text-align: center;">9</td>
+<td style="text-align: center;">壬</td>
+<td style="text-align: center;">Nhâm</td>
+<td style="text-align: center;">Dương</td>
+<td style="text-align: center;">Thủy</td>
+</tr>
+<tr>
+<td style="text-align: center;">10</td>
+<td style="text-align: center;">癸</td>
+<td style="text-align: center;">Quý</td>
+<td style="text-align: center;">Âm</td>
+<td style="text-align: center;">Thủy</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Cách nhớ Âm/Dương:</strong> vị trí <strong>lẻ</strong> (1,3,5,7,9) = <strong>Dương</strong>; vị trí <strong>chẵn</strong> (2,4,6,8,10) = <strong>Âm</strong>. Chỉ cần thuộc đúng thứ tự 10 Can là suy ra được Âm Dương ngay, không cần học riêng.</p>
+<p><strong>Cách nhớ Ngũ Hành:</strong> cứ <strong>2 Can liền nhau</strong> hợp thành 1 hành, và thứ tự 5 hành đi đúng theo vòng tương sinh Mộc → Hỏa → Thổ → Kim → Thủy:
+(Giáp, Ất) = Mộc → (Bính, Đinh) = Hỏa → (Mậu, Kỷ) = Thổ → (Canh, Tân) = Kim → (Nhâm, Quý) = Thủy.</p>
+<p>Câu quyết truyền thống hay dùng: <em>"Giáp Ất Mộc, Bính Đinh Hỏa, Mậu Kỷ Thổ, Canh Tân Kim, Nhâm Quý Thủy."</em> — đọc thành nhịp như vè, lặp 20–30 lần trong 1–2 ngày là thuộc phản xạ.</p>
+<h4>2.1.3. 12 Địa Chi — bảng đầy đủ</h4>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">STT</th>
+<th style="text-align: center;">Chữ Hán</th>
+<th style="text-align: center;">Âm Hán Việt</th>
+<th style="text-align: center;">Con giáp</th>
+<th style="text-align: center;">Âm/Dương</th>
+<th style="text-align: center;">Ngũ Hành</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">子</td>
+<td style="text-align: center;">Tý</td>
+<td style="text-align: center;">Chuột</td>
+<td style="text-align: center;">Dương</td>
+<td style="text-align: center;">Thủy</td>
+</tr>
+<tr>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">丑</td>
+<td style="text-align: center;">Sửu</td>
+<td style="text-align: center;">Trâu</td>
+<td style="text-align: center;">Âm</td>
+<td style="text-align: center;">Thổ</td>
+</tr>
+<tr>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">寅</td>
+<td style="text-align: center;">Dần</td>
+<td style="text-align: center;">Hổ</td>
+<td style="text-align: center;">Dương</td>
+<td style="text-align: center;">Mộc</td>
+</tr>
+<tr>
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">卯</td>
+<td style="text-align: center;">Mão</td>
+<td style="text-align: center;">Mèo/Thỏ</td>
+<td style="text-align: center;">Âm</td>
+<td style="text-align: center;">Mộc</td>
+</tr>
+<tr>
+<td style="text-align: center;">5</td>
+<td style="text-align: center;">辰</td>
+<td style="text-align: center;">Thìn</td>
+<td style="text-align: center;">Rồng</td>
+<td style="text-align: center;">Dương</td>
+<td style="text-align: center;">Thổ</td>
+</tr>
+<tr>
+<td style="text-align: center;">6</td>
+<td style="text-align: center;">巳</td>
+<td style="text-align: center;">Tỵ</td>
+<td style="text-align: center;">Rắn</td>
+<td style="text-align: center;">Âm</td>
+<td style="text-align: center;">Hỏa</td>
+</tr>
+<tr>
+<td style="text-align: center;">7</td>
+<td style="text-align: center;">午</td>
+<td style="text-align: center;">Ngọ</td>
+<td style="text-align: center;">Ngựa</td>
+<td style="text-align: center;">Dương</td>
+<td style="text-align: center;">Hỏa</td>
+</tr>
+<tr>
+<td style="text-align: center;">8</td>
+<td style="text-align: center;">未</td>
+<td style="text-align: center;">Mùi</td>
+<td style="text-align: center;">Dê</td>
+<td style="text-align: center;">Âm</td>
+<td style="text-align: center;">Thổ</td>
+</tr>
+<tr>
+<td style="text-align: center;">9</td>
+<td style="text-align: center;">申</td>
+<td style="text-align: center;">Thân</td>
+<td style="text-align: center;">Khỉ</td>
+<td style="text-align: center;">Dương</td>
+<td style="text-align: center;">Kim</td>
+</tr>
+<tr>
+<td style="text-align: center;">10</td>
+<td style="text-align: center;">酉</td>
+<td style="text-align: center;">Dậu</td>
+<td style="text-align: center;">Gà</td>
+<td style="text-align: center;">Âm</td>
+<td style="text-align: center;">Kim</td>
+</tr>
+<tr>
+<td style="text-align: center;">11</td>
+<td style="text-align: center;">戌</td>
+<td style="text-align: center;">Tuất</td>
+<td style="text-align: center;">Chó</td>
+<td style="text-align: center;">Dương</td>
+<td style="text-align: center;">Thổ</td>
+</tr>
+<tr>
+<td style="text-align: center;">12</td>
+<td style="text-align: center;">亥</td>
+<td style="text-align: center;">Hợi</td>
+<td style="text-align: center;">Lợn</td>
+<td style="text-align: center;">Âm</td>
+<td style="text-align: center;">Thủy</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Cách nhớ Âm/Dương:</strong> giống Thiên Can — vị trí <strong>lẻ</strong> (1,3,5,7,9,11: Tý, Dần, Thìn, Ngọ, Thân, Tuất) = <strong>Dương</strong>; vị trí <strong>chẵn</strong> (2,4,6,8,10,12: Sửu, Mão, Tỵ, Mùi, Dậu, Hợi) = <strong>Âm</strong>.</p>
+<p><strong>Cách nhớ Ngũ Hành — đây là phần dễ nhầm nhất với người mới</strong>, vì không đơn giản như Thiên Can (không phải "2 Chi liền nhau 1 hành"). Hãy nhớ theo <strong>4 nhóm gắn với 4 mùa</strong>, cộng thêm nhóm Thổ riêng:</p>
+<ul>
+<li><strong>Dần, Mão</strong> (đầu và giữa mùa Xuân) → <strong>Mộc</strong></li>
+<li><strong>Tỵ, Ngọ</strong> (đầu và giữa mùa Hạ) → <strong>Hỏa</strong></li>
+<li><strong>Thân, Dậu</strong> (đầu và giữa mùa Thu) → <strong>Kim</strong></li>
+<li><strong>Hợi, Tý</strong> (đầu và giữa mùa Đông) → <strong>Thủy</strong></li>
+<li><strong>Thìn, Tuất, Sửu, Mùi</strong> (tháng cuối của mỗi mùa: cuối Xuân, cuối Hạ, cuối Thu, cuối Đông) → đều là <strong>Thổ</strong></li>
+</ul>
+<p>Lý do 4 chi Thìn Tuất Sửu Mùi đều thuộc Thổ: theo quan niệm Ngũ Hành cổ, Thổ không có mùa riêng mà "vượng" (mạnh) vào tháng cuối của cả 4 mùa còn lại — đóng vai trò trung gian chuyển giao giữa các mùa (nên nhóm 4 chi này còn gọi là <strong>Tứ Mộ</strong> hoặc <strong>Tứ Khố</strong>, nghĩa là "kho chứa" của 4 hành kia). Đây cũng là lý do trong 12 Địa Chi có tới 4 chi cùng mang hành Thổ trong khi 4 hành còn lại mỗi hành chỉ có 2 chi.</p>
+<blockquote>
+<p>⚠️ <strong>Lưu ý quan trọng:</strong> Ngũ Hành của Địa Chi ở đây là hành "bản khí" dùng phổ biến nhất trong Lục Nhâm — Bát Tự — Tử Vi. Ở tầng kỹ thuật sâu hơn (không thuộc phạm vi Giai đoạn 0), mỗi Địa Chi thực ra còn chứa nhiều "Tàng Can" (Can ẩn bên trong) với hành khác nhau — ví dụ Dần tàng Giáp Mộc, Bính Hỏa, Mậu Thổ. Điều này thuộc phạm vi nâng cao, <strong>chưa cần học ở đây</strong> — chỉ cần nắm chắc bảng hành đơn (bản khí) ở trên là đủ cho Giai đoạn 0–2.</p>
+</blockquote>
+<hr />
+<p><a id="02-ngu-hanh-sinh-khac"></a></p>
+<h3>0.2. Ngũ Hành sinh khắc</h3>
+<h4>2.2.1. Tương sinh (相生) — "cái này nuôi dưỡng, tạo ra cái kia"</h4>
+<table>
+<thead>
+<tr>
+<th>Chiều sinh</th>
+<th>Diễn giải cổ truyền ("vì sao")</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mộc sinh Hỏa</td>
+<td>Gỗ/cây khô là nhiên liệu đốt cháy thành lửa</td>
+</tr>
+<tr>
+<td>Hỏa sinh Thổ</td>
+<td>Lửa đốt vật chất thành tro tàn, tro trở thành đất</td>
+</tr>
+<tr>
+<td>Thổ sinh Kim</td>
+<td>Kim loại, khoáng chất được hình thành và khai thác từ trong lòng đất</td>
+</tr>
+<tr>
+<td>Kim sinh Thủy</td>
+<td>Kim loại nung nóng chảy thành thể lỏng; hoặc khí lạnh của Kim làm ngưng đọng thành nước</td>
+</tr>
+<tr>
+<td>Thủy sinh Mộc</td>
+<td>Nước tưới nuôi cây cối sinh trưởng</td>
+</tr>
+</tbody>
+</table>
+<p>Vòng tương sinh khép kín: <strong>Mộc → Hỏa → Thổ → Kim → Thủy → (quay lại Mộc)</strong>, không có điểm bắt đầu/kết thúc thật sự — học thuộc như một vòng tròn.</p>
+<h4>2.2.2. Tương khắc (相剋) — "cái này chế ngự, áp chế cái kia"</h4>
+<table>
+<thead>
+<tr>
+<th>Chiều khắc</th>
+<th>Diễn giải cổ truyền ("vì sao")</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mộc khắc Thổ</td>
+<td>Rễ cây đâm xuyên, hút hết dưỡng chất của đất</td>
+</tr>
+<tr>
+<td>Thổ khắc Thủy</td>
+<td>Đất/đê đắp lên để ngăn, chặn dòng nước</td>
+</tr>
+<tr>
+<td>Thủy khắc Hỏa</td>
+<td>Nước dập tắt lửa</td>
+</tr>
+<tr>
+<td>Hỏa khắc Kim</td>
+<td>Lửa (lò rèn) nung chảy, uốn nắn kim loại</td>
+</tr>
+<tr>
+<td>Kim khắc Mộc</td>
+<td>Kim loại (rìu, cưa) chặt đốn cây cối</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mẹo nhớ nhanh mối liên hệ giữa tương sinh và tương khắc:</strong> nếu đã thuộc vòng tương sinh Mộc→Hỏa→Thổ→Kim→Thủy→Mộc, thì <strong>tương khắc chính là "cách 1 hành" trong vòng đó</strong> — mỗi hành khắc hành đứng <strong>sau 2 bước</strong> theo chiều tương sinh (hay nói cách khác, khắc hành mà nó "nhảy cóc" qua một hành ở giữa): Mộc (bỏ qua Hỏa) → khắc Thổ; Thổ (bỏ qua Kim) → khắc Thủy; Thủy (bỏ qua Mộc) → khắc Hỏa; Hỏa (bỏ qua Thổ) → khắc Kim; Kim (bỏ qua Thủy) → khắc Mộc. Nếu vẽ 5 hành thành 1 ngũ giác đều, vòng tương sinh là đường nối các đỉnh liền kề (ngũ giác), còn vòng tương khắc là đường nối các đỉnh cách nhau 1 (ngôi sao 5 cánh) — đây là hình ảnh kinh điển hay gặp trong sách Ngũ Hành, giúp ghi nhớ trực quan cả hai vòng cùng lúc.</p>
+<h4>2.2.3. Vì sao phải "phản xạ tức thì"</h4>
+<p>Ở Giai đoạn 2 (Tam Truyền), thao tác lặp đi lặp lại nhiều nhất là: nhìn 2 Can/Chi, hỏi "cái nào khắc cái nào, hay không khắc nhau". Việc rút Tam Truyền theo <strong>Tặc Khắc Pháp</strong> (cách phổ biến nhất) hoàn toàn dựa trên việc xác định nhanh, chính xác quan hệ sinh khắc giữa Thiên Bàn và Địa Bàn ở từng cung. Nếu ở bước này bạn phải dừng lại tính nhẩm 2–3 giây, luận một quẻ hoàn chỉnh sẽ mất rất nhiều thời gian và dễ nhầm dây chuyền (nhầm 1 chỗ sinh khắc → chọn sai Tam Truyền → luận sai từ gốc). Đây là lý do giáo trình gốc nhấn mạnh "phải phản xạ tức thì".</p>
+<hr />
+<p><a id="03-bat-quai-va-phuong-vi"></a></p>
+<h3>0.3. Bát Quái và phương vị</h3>
+<h4>2.3.1. Tám quái là gì</h4>
+<p>Bát Quái (八卦) là 8 tổ hợp gồm 3 vạch (hào) xếp chồng, mỗi vạch là <strong>Dương (vạch liền —)</strong> hoặc <strong>Âm (vạch đứt - -)</strong>, tạo ra 2³ = 8 tổ hợp. Mỗi quái tượng trưng cho một hiện tượng tự nhiên gốc:</p>
+<table>
+<thead>
+<tr>
+<th>Quái</th>
+<th style="text-align: center;">Chữ Hán</th>
+<th>Tượng</th>
+<th>Ngũ Hành</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Càn</td>
+<td style="text-align: center;">乾</td>
+<td>Trời</td>
+<td>Kim</td>
+</tr>
+<tr>
+<td>Khảm</td>
+<td style="text-align: center;">坎</td>
+<td>Nước</td>
+<td>Thủy</td>
+</tr>
+<tr>
+<td>Cấn</td>
+<td style="text-align: center;">艮</td>
+<td>Núi</td>
+<td>Thổ</td>
+</tr>
+<tr>
+<td>Chấn</td>
+<td style="text-align: center;">震</td>
+<td>Sấm</td>
+<td>Mộc</td>
+</tr>
+<tr>
+<td>Tốn</td>
+<td style="text-align: center;">巽</td>
+<td>Gió</td>
+<td>Mộc</td>
+</tr>
+<tr>
+<td>Ly</td>
+<td style="text-align: center;">離</td>
+<td>Lửa</td>
+<td>Hỏa</td>
+</tr>
+<tr>
+<td>Khôn</td>
+<td style="text-align: center;">坤</td>
+<td>Đất</td>
+<td>Thổ</td>
+</tr>
+<tr>
+<td>Đoài</td>
+<td style="text-align: center;">兌</td>
+<td>Đầm/Hồ</td>
+<td>Kim</td>
+</tr>
+</tbody>
+</table>
+<p>Bát Quái có <strong>hai cách sắp xếp phương vị khác nhau</strong>, dễ gây nhầm lẫn nếu không phân biệt rõ:</p>
+<ul>
+<li><strong>Tiên Thiên Bát Quái</strong> (Phục Hy Bát Quái) — thứ tự mang tính vũ trụ luận, biểu thị trật tự "trước khi trời đất hình thành" — Càn ở Nam, Khôn ở Bắc.</li>
+<li><strong>Hậu Thiên Bát Quái</strong> (Văn Vương Bát Quái) — thứ tự mang tính ứng dụng thực tế, gắn với chu kỳ mùa và la bàn phong thủy — đây là bảng <strong>được dùng trong Lục Nhâm cũng như đa số ứng dụng phong thủy/chiêm bốc thực hành</strong>.</li>
+</ul>
+<blockquote>
+<p>⚠️ <strong>Giai đoạn 0 chỉ cần nắm Hậu Thiên Bát Quái.</strong> Tiên Thiên Bát Quái thuộc phạm vi Kinh Dịch/Mai Hoa Dịch Số nâng cao hơn, không phải trọng tâm của Lục Nhâm nhập môn — nêu ở đây chỉ để bạn không nhầm lẫn khi đọc tài liệu và thấy hai bảng phương vị khác nhau.</p>
+</blockquote>
+<h4>2.3.2. Hậu Thiên Bát Quái — bảng phương vị đầy đủ (Đây là bảng dùng chính)</h4>
+<table>
+<thead>
+<tr>
+<th>Quái</th>
+<th style="text-align: center;">Phương vị</th>
+<th style="text-align: center;">Số Lạc Thư (Hà Đồ Lạc Thư)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Khảm (坎)</td>
+<td style="text-align: center;"><strong>Bắc</strong></td>
+<td style="text-align: center;">1</td>
+</tr>
+<tr>
+<td>Khôn (坤)</td>
+<td style="text-align: center;"><strong>Tây Nam</strong></td>
+<td style="text-align: center;">2</td>
+</tr>
+<tr>
+<td>Chấn (震)</td>
+<td style="text-align: center;"><strong>Đông</strong></td>
+<td style="text-align: center;">3</td>
+</tr>
+<tr>
+<td>Tốn (巽)</td>
+<td style="text-align: center;"><strong>Đông Nam</strong></td>
+<td style="text-align: center;">4</td>
+</tr>
+<tr>
+<td><em>(Trung cung)</em></td>
+<td style="text-align: center;"><em>Giữa</em></td>
+<td style="text-align: center;"><em>5</em></td>
+</tr>
+<tr>
+<td>Càn (乾)</td>
+<td style="text-align: center;"><strong>Tây Bắc</strong></td>
+<td style="text-align: center;">6</td>
+</tr>
+<tr>
+<td>Đoài (兌)</td>
+<td style="text-align: center;"><strong>Tây</strong></td>
+<td style="text-align: center;">7</td>
+</tr>
+<tr>
+<td>Cấn (艮)</td>
+<td style="text-align: center;"><strong>Đông Bắc</strong></td>
+<td style="text-align: center;">8</td>
+</tr>
+<tr>
+<td>Ly (離)</td>
+<td style="text-align: center;"><strong>Nam</strong></td>
+<td style="text-align: center;">9</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Câu quyết dễ nhớ (đọc theo 4 hướng chính trước, rồi 4 hướng phụ sau):</strong></p>
+<p><em>"Ly Nam, Khảm Bắc, Chấn Đông, Đoài Tây — bốn hướng chính. Càn Tây Bắc, Khôn Tây Nam, Cấn Đông Bắc, Tốn Đông Nam — bốn hướng góc."</em></p>
+<p><strong>Cách nhớ có căn cứ (không học vẹt):</strong> phương vị của mỗi quái ở Hậu Thiên Bát Quái <strong>khớp với chính Ngũ Hành của quái đó và Ngũ Hành của phương vị</strong> — đây là điểm rất hữu ích để tự kiểm tra khi quên:
+- Ly = Hỏa → đặt ở phương <strong>Nam</strong> (Nam thuộc Hỏa).
+- Khảm = Thủy → đặt ở phương <strong>Bắc</strong> (Bắc thuộc Thủy).
+- Chấn, Tốn = Mộc → đặt ở phương <strong>Đông</strong> và <strong>Đông Nam</strong> (Đông thuộc Mộc).
+- Càn, Đoài = Kim → đặt ở phương <strong>Tây Bắc</strong> và <strong>Tây</strong> (Tây thuộc Kim).
+- Khôn, Cấn = Thổ → đặt ở 2 góc còn lại <strong>Tây Nam</strong> và <strong>Đông Bắc</strong> (Thổ không có phương chính riêng, nằm ở các góc giao mùa — giống hệt lý do Thìn Tuất Sửu Mùi đều là Thổ ở mục 0.1).</p>
+<p>Nếu bạn nhớ chắc Ngũ Hành-phương vị cơ bản (Đông=Mộc, Nam=Hỏa, Tây=Kim, Bắc=Thủy, Trung ương=Thổ — vốn đã quen thuộc nếu học qua Ngũ Hành cơ bản), bạn có thể <strong>suy ra lại</strong> gần như toàn bộ bảng Hậu Thiên Bát Quái mà không cần học vẹt, chỉ cần nhớ thêm quy tắc "quái Thổ (Khôn, Cấn) nằm ở góc, không nằm ở hướng chính".</p>
+<blockquote>
+<p>⚠️ <strong>Điểm dễ gây rối khi tra hình vẽ:</strong> la bàn/sơ đồ Bát Quái truyền thống Trung Hoa – Việt Nam thường <strong>vẽ Nam ở trên, Bắc ở dưới</strong> (ngược với bản đồ hiện đại phương Tây luôn để Bắc ở trên). Khi bạn tra một hình Bát Quái trên mạng hoặc trong sách cổ mà thấy Ly (Nam) nằm ở phía trên cùng, đó không phải lỗi — đó là quy ước truyền thống. Hãy xác nhận quy ước của mỗi hình trước khi đọc phương vị, tránh bị đảo ngược Nam–Bắc.</p>
+</blockquote>
+<hr />
+<p><a id="04-lich-phap-co-ban"></a></p>
+<h3>0.4. Lịch pháp cơ bản</h3>
+<p>Đây là phần <strong>kỹ thuật quan trọng nhất</strong> của Giai đoạn 0, vì sai sót ở đây (tính sai Can Chi Ngày/Giờ, hoặc xác định sai tiết khí) sẽ khiến toàn bộ lá số Lục Nhâm dựng sai ngay từ gốc — không có cách nào "sửa lại" ở các bước sau.</p>
+<h4>2.4.1. Vì sao Lục Nhâm không dùng lịch âm thông thường để lấy Nguyệt Tướng</h4>
+<p>Âm lịch Việt Nam/Trung Hoa truyền thống chia tháng theo <strong>chu kỳ Mặt Trăng</strong> (từ ngày Sóc/không trăng này đến ngày Sóc kế tiếp, ~29,5 ngày), nên "ngày 1 tháng 6 âm lịch" của các năm khác nhau có thể rơi vào các thời điểm rất khác nhau trong chu kỳ Mặt Trời (có năm cần thêm tháng nhuận để bù). Trong khi đó, <strong>tiết khí</strong> được tính hoàn toàn theo vị trí biểu kiến của Mặt Trời trên vòng hoàng đạo (kinh độ Mặt Trời — Solar longitude), nên nó phản ánh đúng và ổn định sự vận động thời tiết/mùa vụ qua các năm.</p>
+<p>Vì Nguyệt Tướng (thần tướng gắn với "tháng" trong Lục Nhâm — sẽ học kỹ ở Giai đoạn 1) biểu thị vị trí Mặt Trời tại thời điểm chiêm quẻ, nó <strong>phải lấy theo tiết khí (lịch Mặt Trời)</strong>, không lấy theo ngày âm lịch (lịch Mặt Trăng). Đây là lý do bảng 24 tiết khí là kiến thức bắt buộc ở Giai đoạn 0, dù bạn không dùng âm lịch trong suốt quá trình học Lục Nhâm.</p>
+<h4>2.4.2. Bảng đầy đủ 24 tiết khí</h4>
+<p>24 tiết khí chia đều vòng hoàng đạo (360°) thành 24 phần, mỗi phần 15°, cách nhau trung bình khoảng 15 ngày. Ngày dương lịch tương ứng <strong>có thể lệch 1 ngày (đôi khi 2 ngày ở các mốc đặc biệt) giữa các năm khác nhau</strong>, vì năm dương lịch (365 hoặc 366 ngày) không chia hết cho 24 — do đó bảng dưới đây chỉ cho <strong>khoảng ngày gần đúng</strong>, luôn cần đối chiếu lịch vạn niên của đúng năm đang xét để lấy giờ/phút chính xác.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">#</th>
+<th>Tiết khí</th>
+<th style="text-align: center;">Chữ Hán</th>
+<th style="text-align: center;">Khoảng ngày dương lịch (gần đúng)</th>
+<th>Ý nghĩa mùa vụ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">1</td>
+<td>Lập Xuân</td>
+<td style="text-align: center;">立春</td>
+<td style="text-align: center;">4–5/2</td>
+<td>Bắt đầu mùa Xuân</td>
+</tr>
+<tr>
+<td style="text-align: center;">2</td>
+<td>Vũ Thủy</td>
+<td style="text-align: center;">雨水</td>
+<td style="text-align: center;">18–19/2</td>
+<td>Mưa ẩm bắt đầu nhiều</td>
+</tr>
+<tr>
+<td style="text-align: center;">3</td>
+<td>Kinh Trập</td>
+<td style="text-align: center;">驚蟄</td>
+<td style="text-align: center;">5–6/3</td>
+<td>Sâu bọ tỉnh giấc</td>
+</tr>
+<tr>
+<td style="text-align: center;">4</td>
+<td>Xuân Phân</td>
+<td style="text-align: center;">春分</td>
+<td style="text-align: center;">20–21/3</td>
+<td>Giữa Xuân, ngày đêm bằng nhau</td>
+</tr>
+<tr>
+<td style="text-align: center;">5</td>
+<td>Thanh Minh</td>
+<td style="text-align: center;">清明</td>
+<td style="text-align: center;">4–5/4</td>
+<td>Trời trong sáng</td>
+</tr>
+<tr>
+<td style="text-align: center;">6</td>
+<td>Cốc Vũ</td>
+<td style="text-align: center;">穀雨</td>
+<td style="text-align: center;">20–21/4</td>
+<td>Mưa rào giúp lúa nảy mầm</td>
+</tr>
+<tr>
+<td style="text-align: center;">7</td>
+<td>Lập Hạ</td>
+<td style="text-align: center;">立夏</td>
+<td style="text-align: center;">5–6/5</td>
+<td>Bắt đầu mùa Hạ</td>
+</tr>
+<tr>
+<td style="text-align: center;">8</td>
+<td>Tiểu Mãn</td>
+<td style="text-align: center;">小滿</td>
+<td style="text-align: center;">21–22/5</td>
+<td>Lúa bắt đầu chắc hạt</td>
+</tr>
+<tr>
+<td style="text-align: center;">9</td>
+<td>Mang Chủng</td>
+<td style="text-align: center;">芒種</td>
+<td style="text-align: center;">5–6/6</td>
+<td>Mùa gieo hạt có râu (lúa, mạch)</td>
+</tr>
+<tr>
+<td style="text-align: center;">10</td>
+<td>Hạ Chí</td>
+<td style="text-align: center;">夏至</td>
+<td style="text-align: center;">21–22/6</td>
+<td>Giữa Hạ, ngày dài nhất năm</td>
+</tr>
+<tr>
+<td style="text-align: center;">11</td>
+<td>Tiểu Thử</td>
+<td style="text-align: center;">小暑</td>
+<td style="text-align: center;">7–8/7</td>
+<td>Bắt đầu nóng</td>
+</tr>
+<tr>
+<td style="text-align: center;">12</td>
+<td>Đại Thử</td>
+<td style="text-align: center;">大暑</td>
+<td style="text-align: center;">22–23/7</td>
+<td>Nóng cực điểm</td>
+</tr>
+<tr>
+<td style="text-align: center;">13</td>
+<td>Lập Thu</td>
+<td style="text-align: center;">立秋</td>
+<td style="text-align: center;">7–8/8</td>
+<td>Bắt đầu mùa Thu</td>
+</tr>
+<tr>
+<td style="text-align: center;">14</td>
+<td>Xử Thử</td>
+<td style="text-align: center;">處暑</td>
+<td style="text-align: center;">23–24/8</td>
+<td>Chấm dứt nóng</td>
+</tr>
+<tr>
+<td style="text-align: center;">15</td>
+<td>Bạch Lộ</td>
+<td style="text-align: center;">白露</td>
+<td style="text-align: center;">7–8/9</td>
+<td>Sương trắng xuất hiện</td>
+</tr>
+<tr>
+<td style="text-align: center;">16</td>
+<td>Thu Phân</td>
+<td style="text-align: center;">秋分</td>
+<td style="text-align: center;">23–24/9</td>
+<td>Giữa Thu, ngày đêm bằng nhau</td>
+</tr>
+<tr>
+<td style="text-align: center;">17</td>
+<td>Hàn Lộ</td>
+<td style="text-align: center;">寒露</td>
+<td style="text-align: center;">8–9/10</td>
+<td>Sương lạnh</td>
+</tr>
+<tr>
+<td style="text-align: center;">18</td>
+<td>Sương Giáng</td>
+<td style="text-align: center;">霜降</td>
+<td style="text-align: center;">23–24/10</td>
+<td>Sương muối xuất hiện</td>
+</tr>
+<tr>
+<td style="text-align: center;">19</td>
+<td>Lập Đông</td>
+<td style="text-align: center;">立冬</td>
+<td style="text-align: center;">7–8/11</td>
+<td>Bắt đầu mùa Đông</td>
+</tr>
+<tr>
+<td style="text-align: center;">20</td>
+<td>Tiểu Tuyết</td>
+<td style="text-align: center;">小雪</td>
+<td style="text-align: center;">22–23/11</td>
+<td>Bắt đầu có tuyết (vùng ôn đới)</td>
+</tr>
+<tr>
+<td style="text-align: center;">21</td>
+<td>Đại Tuyết</td>
+<td style="text-align: center;">大雪</td>
+<td style="text-align: center;">7–8/12</td>
+<td>Tuyết dày</td>
+</tr>
+<tr>
+<td style="text-align: center;">22</td>
+<td>Đông Chí</td>
+<td style="text-align: center;">冬至</td>
+<td style="text-align: center;">21–22/12</td>
+<td>Giữa Đông, đêm dài nhất năm</td>
+</tr>
+<tr>
+<td style="text-align: center;">23</td>
+<td>Tiểu Hàn</td>
+<td style="text-align: center;">小寒</td>
+<td style="text-align: center;">5–6/1</td>
+<td>Bắt đầu rét</td>
+</tr>
+<tr>
+<td style="text-align: center;">24</td>
+<td>Đại Hàn</td>
+<td style="text-align: center;">大寒</td>
+<td style="text-align: center;">20–21/1</td>
+<td>Rét cực điểm</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>Ghi chú kỹ thuật: 24 tiết khí được chia thành 2 loại xen kẽ — <strong>"Tiết"</strong> (12 mốc lẻ trong bảng: Lập Xuân, Kinh Trập, Thanh Minh...) và <strong>"Trung khí"</strong> (12 mốc chẵn: Vũ Thủy, Xuân Phân, Cốc Vũ...). Trong bảng Nguyệt Tướng ở Giai đoạn 1 của giáo trình gốc, mỗi "tháng Nguyệt Tướng" được tính bắt đầu từ một <strong>Trung khí</strong> và kết thúc trước Trung khí kế tiếp (ví dụ "Đại Thử → Lập Thu" là cách viết tắt cho khoảng từ Trung khí Đại Thử đến hết Tiết Lập Thu, trước khi tới Trung khí Xử Thử). Việc dựng Nguyệt Tướng đầy đủ thuộc Giai đoạn 1 — ở đây bạn chỉ cần thuộc bảng 24 tiết khí và biết tra đúng tiết khí hiện hành cho một ngày cho trước.</p>
+</blockquote>
+<h4>2.4.3. Can Chi của Ngày — hai phương pháp tính</h4>
+<p><strong>Phương pháp A — Đếm từ một mốc đã biết (khuyến nghị cho người mới, làm được bằng tay)</strong></p>
+<p>Nguyên lý: chu kỳ Can Chi Ngày lặp lại sau đúng 60 ngày (Lục Thập Hoa Giáp). Nếu bạn biết chắc Can Chi của <strong>một ngày bất kỳ</strong> (gọi là ngày mốc — có thể lấy từ lịch vạn niên, hoặc từ ví dụ đã được kiểm chứng trong bài học này ở mục 3), bạn có thể suy ra Can Chi của bất kỳ ngày nào khác bằng cách:</p>
+<ol>
+<li>Đếm số ngày chênh lệch <strong>N</strong> giữa ngày cần tính và ngày mốc (ngày sau mốc thì N dương, ngày trước mốc thì N âm).</li>
+<li>Can mới = đếm tới từ Can mốc, tiến <strong>N vị trí</strong> trong vòng lặp 10 Can (nếu N âm thì lùi lại).</li>
+<li>Chi mới = đếm tới từ Chi mốc, tiến <strong>N vị trí</strong> trong vòng lặp 12 Chi (nếu N âm thì lùi lại).</li>
+</ol>
+<p>Đây thực chất là phép cộng modulo (chia lấy dư) nhưng làm bằng tay qua việc "đếm ngón tay" trên vòng tròn 10 Can và vòng tròn 12 Chi — cách làm này giống hệt cách các thầy Lục Nhâm cổ truyền thao tác khi chưa có máy tính.</p>
+<p><strong>Phương pháp B — Công thức số ngày Julius (Julian Day Number), chặt chẽ hơn, phù hợp khi đối chiếu bằng công cụ</strong></p>
+<p>Số ngày Julius (ký hiệu N) là số thứ tự ngày liên tục, đếm không ngắt quãng từ một mốc thiên văn cổ (trưa ngày 1/1/4713 TCN theo lịch Julius) — đây là hệ đếm ngày chuẩn dùng trong thiên văn học và trong các thuật toán chuyển đổi âm-dương lịch (ví dụ thuật toán của nhà nghiên cứu Hồ Ngọc Đức, được dùng rộng rãi trong các phần mềm lịch Việt Nam). Với N là số ngày Julius của ngày cần tính:</p>
+<ul>
+<li><strong>Thiên Can:</strong> lấy số dư của phép chia <strong>(N + 9) : 10</strong> → số dư 0 = Giáp, 1 = Ất, 2 = Bính, 3 = Đinh, 4 = Mậu, 5 = Kỷ, 6 = Canh, 7 = Tân, 8 = Nhâm, 9 = Quý.</li>
+<li><strong>Địa Chi:</strong> lấy số dư của phép chia <strong>(N + 1) : 12</strong> → số dư 0 = Tý, 1 = Sửu, 2 = Dần, 3 = Mão, 4 = Thìn, 5 = Tỵ, 6 = Ngọ, 7 = Mùi, 8 = Thân, 9 = Dậu, 10 = Tuất, 11 = Hợi.</li>
+</ul>
+<p>Việc tự tính N (số ngày Julius) từ một ngày dương lịch bất kỳ đòi hỏi một công thức thiên văn riêng (xử lý cả năm nhuận) — công thức này <strong>có thể tra bằng công cụ chuyển đổi ngày Julius trực tuyến</strong>, hoặc dùng công thức đầy đủ nêu ở mục 3 (ví dụ minh họa) nếu bạn muốn tự tay tính trọn vẹn. Với Giai đoạn 0, việc quan trọng là <strong>hiểu và làm được Phương pháp A</strong>; Phương pháp B nên coi là cách "hiểu bản chất toán học" và cách đối chiếu kết quả khi dùng phần mềm, đúng như tinh thần "hiểu logic tính, không chỉ tra bảng" mà giáo trình gốc yêu cầu.</p>
+<h4>2.4.4. Can Chi của Giờ — quy tắc "Ngũ Thử Độn" (五鼠遁)</h4>
+<p><strong>Ngũ Thử Độn</strong> (nghĩa đen: "phép độn 5 con chuột" — vì giờ Tý đầu tiên trong ngày luôn gắn với con Chuột) là quy tắc suy ra Can của Giờ dựa vào Can của Ngày. Nguyên lý: mỗi ngày có 12 giờ Chi (Tý → Hợi), Chi của giờ luôn cố định theo khung giờ (xem bảng ở mục 2.4.5), chỉ có <strong>Can của giờ Tý đầu ngày là thay đổi tùy theo Can của Ngày hôm đó</strong> — sau đó Can của các giờ tiếp theo cứ nối tiếp tuần tự.</p>
+<p><strong>Bảng gốc (khởi Can giờ Tý theo Can ngày):</strong></p>
+<table>
+<thead>
+<tr>
+<th>Can Ngày</th>
+<th style="text-align: center;">Can của giờ Tý (giờ đầu ngày)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Giáp hoặc Kỷ</td>
+<td style="text-align: center;"><strong>Giáp</strong> Tý</td>
+</tr>
+<tr>
+<td>Ất hoặc Canh</td>
+<td style="text-align: center;"><strong>Bính</strong> Tý</td>
+</tr>
+<tr>
+<td>Bính hoặc Tân</td>
+<td style="text-align: center;"><strong>Mậu</strong> Tý</td>
+</tr>
+<tr>
+<td>Đinh hoặc Nhâm</td>
+<td style="text-align: center;"><strong>Canh</strong> Tý</td>
+</tr>
+<tr>
+<td>Mậu hoặc Quý</td>
+<td style="text-align: center;"><strong>Nhâm</strong> Tý</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Câu phú gốc chữ Hán</strong> (thường gặp trong các sách Tử Bình/Lục Nhâm cổ, giúp ghi nhớ bảng trên):</p>
+<blockquote>
+<p>甲己還加甲 (Giáp Kỷ hoàn gia Giáp)
+乙庚丙作初 (Ất Canh Bính tác sơ)
+丙辛從戊起 (Bính Tân tòng Mậu khởi)
+丁壬庚子居 (Đinh Nhâm Canh Tý cư)
+戊癸何方發 (Mậu Quý hà phương phát)
+壬子是真途 (Nhâm Tý thị chân đồ)</p>
+</blockquote>
+<p>Sau khi xác định được Can Chi giờ Tý, các giờ tiếp theo trong ngày (Sửu, Dần, Mão...) chỉ cần <strong>đếm tiếp tuần tự</strong> cả Can lẫn Chi theo đúng thứ tự Lục Thập Hoa Giáp — hoàn toàn giống cách đếm ngày ở mục 2.4.3 (Phương pháp A), chỉ khác đơn vị đếm là "giờ Chi" thay vì "ngày".</p>
+<p><strong>Cách nhớ nhanh bảng khởi Can giờ Tý (mẹo tính nhẩm không cần thuộc bảng):</strong> lấy số thứ tự của Can Ngày (Giáp=1... Quý=10), nếu Can ngày thuộc nhóm 1–5 (Giáp, Ất, Bính, Đinh, Mậu) thì Can giờ Tý = (số thứ tự Can ngày × 2) − 1; nếu Can ngày thuộc nhóm 6–10 (Kỷ, Canh, Tân, Nhâm, Quý) thì trừ đi 5 trước rồi áp dụng công thức như nhóm 1–5. Ví dụ: Canh là Can thứ 7 → nhóm 6-10 → 7−5=2 (tức "vị trí thứ 2" trong nhóm, giống Ất) → Can giờ Tý = 2×2−1 = 3 = Bính. Khớp với bảng (Ất hoặc Canh → Bính Tý). Nếu công thức này gây rối hơn là giúp ích, cứ học thuộc trực tiếp bảng 5 dòng ở trên — với người mới, cách học thuộc trực tiếp thường nhanh hơn.</p>
+<h4>2.4.5. Giờ chiêm (giờ Chi) và giờ hành chính — phân biệt và quy đổi</h4>
+<p><strong>Giờ chiêm</strong> (còn gọi là "giờ Thiên văn" hoặc đơn giản là "giờ Chi") là cách chia 1 ngày đêm thành <strong>12 khung giờ</strong>, mỗi khung ứng với 1 Địa Chi, mỗi khung dài <strong>2 giờ đồng hồ hiện đại</strong>. Đây là đơn vị thời gian dùng để lập quẻ Lục Nhâm ("giờ chiêm" = thời điểm bạn gieo quẻ/đặt câu hỏi) — khác với "giờ hành chính" (giờ trên đồng hồ, chia ngày thành 24 giờ theo múi giờ chuẩn quốc gia).</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Giờ Chi</th>
+<th style="text-align: center;">Khung giờ hành chính (giờ:phút)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">Tý</td>
+<td style="text-align: center;">23:00 – 00:59</td>
+</tr>
+<tr>
+<td style="text-align: center;">Sửu</td>
+<td style="text-align: center;">01:00 – 02:59</td>
+</tr>
+<tr>
+<td style="text-align: center;">Dần</td>
+<td style="text-align: center;">03:00 – 04:59</td>
+</tr>
+<tr>
+<td style="text-align: center;">Mão</td>
+<td style="text-align: center;">05:00 – 06:59</td>
+</tr>
+<tr>
+<td style="text-align: center;">Thìn</td>
+<td style="text-align: center;">07:00 – 08:59</td>
+</tr>
+<tr>
+<td style="text-align: center;">Tỵ</td>
+<td style="text-align: center;">09:00 – 10:59</td>
+</tr>
+<tr>
+<td style="text-align: center;">Ngọ</td>
+<td style="text-align: center;">11:00 – 12:59</td>
+</tr>
+<tr>
+<td style="text-align: center;">Mùi</td>
+<td style="text-align: center;">13:00 – 14:59</td>
+</tr>
+<tr>
+<td style="text-align: center;">Thân</td>
+<td style="text-align: center;">15:00 – 16:59</td>
+</tr>
+<tr>
+<td style="text-align: center;">Dậu</td>
+<td style="text-align: center;">17:00 – 18:59</td>
+</tr>
+<tr>
+<td style="text-align: center;">Tuất</td>
+<td style="text-align: center;">19:00 – 20:59</td>
+</tr>
+<tr>
+<td style="text-align: center;">Hợi</td>
+<td style="text-align: center;">21:00 – 22:59</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Quy đổi:</strong> để biết một thời điểm giờ hành chính bất kỳ (ví dụ 14h30) rơi vào giờ chiêm nào, chỉ cần tra khung chứa nó trong bảng trên (14h30 → giờ Mùi).</p>
+<p><strong>Điểm kỹ thuật cần lưu ý (mức độ nâng cao, nhưng nên biết để tránh sai số):</strong></p>
+<ol>
+<li><strong>Giờ Tý bắc cầu qua nửa đêm (23:00 → 00:59):</strong> đây là khung giờ duy nhất "cắt ngang" lằn ranh đổi ngày dương lịch. Việc quyết định 23:00–23:59 tính vào <strong>ngày hôm đó</strong> hay <strong>ngày hôm sau</strong> khi tính Can Chi Ngày là điểm <strong>có khác biệt giữa các trường phái</strong> — xem bảng đối chiếu ở mục 5.</li>
+<li><strong>Giờ hành chính Việt Nam là giờ múi (UTC+7), thống nhất toàn quốc</strong>, không phải giờ Mặt Trời thực tại từng địa phương. Giờ Mặt Trời thực (Mặt Trời lên đúng đỉnh đầu = chính Ngọ thật) phụ thuộc <strong>kinh độ địa lý chính xác của nơi chiêm quẻ</strong>, và còn lệch thêm do quỹ đạo Trái Đất không tròn tuyệt đối (hiệu ứng gọi là "phương trình thời gian" — Equation of Time — dao động khoảng <strong>−16 đến +14 phút</strong> trong năm tùy thời điểm). Nói cách khác, "12:00 trưa theo đồng hồ" và "giờ Ngọ chính theo Mặt Trời thực" hầu như không bao giờ trùng khít tuyệt đối, có thể lệch vài chục phút.</li>
+<li><strong>Trong thực hành phổ thông</strong>, đa số người học Lục Nhâm <strong>dùng trực tiếp giờ hành chính theo bảng trên</strong>, coi đó là giờ chiêm — vì độ lệch do kinh độ/phương trình thời gian thường không đủ lớn để đẩy sang khung giờ Chi khác (mỗi khung rộng 2 giờ = 120 phút, trong khi độ lệch tối đa chỉ khoảng 30–45 phút ở Việt Nam). Chỉ khi thời điểm chiêm quẻ <strong>rơi sát ranh giới giữa 2 khung giờ</strong> (ví dụ 12h58, sát ranh Ngọ/Mùi) thì mới cần cân nhắc hiệu chỉnh theo giờ Mặt Trời thực.</li>
+</ol>
+<hr />
+<p><a id="05-tai-lieu-nen"></a></p>
+<h3>0.5. Tài liệu nền</h3>
+<p>Giáo trình gốc chỉ khuyến nghị nhẹ mục này ("không bắt buộc nhưng giúp phản xạ nhanh hơn"), và bài học này giữ đúng tinh thần đó — không mở rộng thành yêu cầu bắt buộc:</p>
+<ul>
+<li><strong>Sách nhập môn Ngũ Hành / Bát Tự cơ bản</strong> (ví dụ dòng sách "Manh phái Bát Tự nhập môn" được nêu trong giáo trình gốc) — giúp bạn gặp lại bộ Can Chi Ngũ Hành trong một ngữ cảnh khác (lá số Bát Tự), củng cố phản xạ đã học ở đây.</li>
+<li><strong>Lịch vạn niên giấy hoặc app có ghi tiết khí chính xác đến giờ/phút</strong> — bắt buộc phải có khi bước sang Giai đoạn 1 (dựng Nguyệt Tướng), nhưng nên làm quen giao diện của nó ngay từ bây giờ.</li>
+<li>Bài học này <strong>tự nó đã cung cấp đủ dữ liệu gốc</strong> (bảng Can Chi, bảng tiết khí, quy tắc Ngũ Thử Độn) để hoàn thành Giai đoạn 0 mà không bắt buộc phải có thêm sách ngoài — các tài liệu trên chỉ mang tính bổ trợ.</li>
+</ul>
+<hr />
+<p><a id="3-vi-du-minh-hoa-tung-buoc-worked-example"></a></p>
+<h2>3. Ví dụ minh họa từng bước (worked example)</h2>
+<p>Chọn ngày cụ thể: <strong>Thứ Tư, ngày 05/08/2026 (dương lịch)</strong>, giờ chiêm là <strong>giờ Ngọ</strong> (11:00–12:59).</p>
+<blockquote>
+<p>Toàn bộ Can Chi Ngày dùng trong ví dụ này đã được đối chiếu chéo với ít nhất 2 nguồn lịch vạn niên trực tuyến độc lập, và kiểm tra lại bằng công thức số ngày Julius (mục 2.4.3 – Phương pháp B).</p>
+</blockquote>
+<p><a id="buoc-1-tinh-can-chi-ngay-bang-phuong-phap-b-so-ngay-julius"></a></p>
+<h3>Bước 1 — Tính Can Chi Ngày bằng Phương pháp B (số ngày Julius)</h3>
+<p><strong>1a. Tính số ngày Julius (N) của ngày 05/08/2026</strong> bằng công thức thiên văn chuẩn (Fliegel &amp; Van Flandern), với <code>year=2026, month=8, day=5</code>:</p>
+<pre><code>a = floor((14 − month) / 12) = floor((14−8)/12) = floor(6/12) = 0
+y = year + 4800 − a = 2026 + 4800 − 0 = 6826
+m = month + 12a − 3 = 8 + 0 − 3 = 5
+
+N = day + floor((153m + 2)/5) + 365y + floor(y/4) − floor(y/100) + floor(y/400) − 32045
+  = 5 + floor((153×5+2)/5) + 365×6826 + floor(6826/4) − floor(6826/100) + floor(6826/400) − 32045
+  = 5 + floor(767/5) + 2.491.490 + 1.706 − 68 + 17 − 32045
+  = 5 + 153 + 2.491.490 + 1.706 − 68 + 17 − 32045
+  = 2.461.258
+</code></pre>
+<p><strong>1b. Áp dụng công thức Can Chi:</strong></p>
+<pre><code>Can: (N + 9) mod 10 = (2.461.258 + 9) mod 10 = 2.461.267 mod 10 = 7  →  dư 7 = Tân
+Chi: (N + 1) mod 12 = (2.461.258 + 1) mod 12 = 2.461.259 mod 12 = 11 →  dư 11 = Hợi
+</code></pre>
+<p>→ <strong>Ngày 05/08/2026 = ngày Tân Hợi (辛亥)</strong>.</p>
+<p><strong>1c. Đối chiếu:</strong> tra độc lập trên 2 nguồn lịch vạn niên trực tuyến (baoquocte.vn, thuvienphapluat.vn – mục "âm lịch hôm nay") đều cho kết quả <strong>ngày Tân Hợi</strong>, khớp hoàn toàn với kết quả tính tay ở trên. Âm lịch tương ứng: 23/6 (âm lịch, năm Bính Ngọ).</p>
+<p><a id="buoc-2-xac-dinh-ngu-hanh-am-duong-cua-can-chi-ngay-vua-tinh"></a></p>
+<h3>Bước 2 — Xác định Ngũ Hành, Âm Dương của Can Chi ngày vừa tính</h3>
+<p>Tra bảng mục 2.1.2 và 2.1.3: <strong>Tân</strong> = Âm, Kim. <strong>Hợi</strong> = Âm, Thủy. (Ghi chú: Can và Chi của cùng 1 ngày không bắt buộc phải cùng Ngũ Hành — ở đây Tân là Kim, Hợi là Thủy, đây là quan hệ Kim sinh Thủy, một tổ hợp "tương sinh" giữa Can và Chi trong ngày, được một số nguồn lịch vạn niên gọi là ngày "Thiên Can sinh Địa Chi" — thuộc diện phụ trợ, không phải trọng tâm Giai đoạn 0, chỉ nêu để bạn thấy ứng dụng thực tế của việc thuộc bảng Ngũ Hành).</p>
+<p><a id="buoc-3-xac-dinh-tiet-khi-hien-hanh-tai-ngay-05082026"></a></p>
+<h3>Bước 3 — Xác định tiết khí hiện hành tại ngày 05/08/2026</h3>
+<p>Tra bảng 24 tiết khí (mục 2.4.2) đối chiếu với lịch vạn niên chính xác đến giờ/phút của đúng năm 2026:</p>
+<ul>
+<li><strong>Đại Thử</strong>: bắt đầu 02:13 ngày 23/07/2026</li>
+<li><strong>Lập Thu</strong>: bắt đầu 18:41 ngày 07/08/2026</li>
+</ul>
+<p>Vì 05/08/2026 nằm sau thời điểm Đại Thử (23/7) và trước thời điểm Lập Thu (18:41 ngày 7/8), nên <strong>tiết khí hiện hành tại ngày 05/08/2026 là Đại Thử</strong> (đang trong khoảng Đại Thử → Lập Thu).</p>
+<p><em>(Kết nối với Giai đoạn 1 — chỉ để định hướng, không triển khai ở đây: theo bảng Nguyệt Tướng của giáo trình gốc, khoảng "Đại Thử → Lập Thu" tương ứng Nguyệt Tướng </em><em>Ngọ (Thắng Quang)</em><em>. Việc dùng Nguyệt Tướng này để dựng Thiên Bàn sẽ học ở Giai đoạn 1, chưa cần làm ở Giai đoạn 0.)</em></p>
+<p><a id="buoc-4-tinh-can-chi-gio-cho-gio-chiem-la-gio-ngo-bang-ngu-th"></a></p>
+<h3>Bước 4 — Tính Can Chi Giờ cho giờ chiêm là giờ Ngọ, bằng Ngũ Thử Độn</h3>
+<p>Can của Ngày là <strong>Tân</strong> → tra bảng Ngũ Thử Độn (mục 2.4.4): "Bính hoặc Tân → giờ Tý là <strong>Mậu</strong> Tý".</p>
+<p>Đếm tiếp tuần tự Can và Chi từ Mậu Tý cho tới giờ Ngọ (đếm 6 bước: Tý→Sửu→Dần→Mão→Thìn→Tỵ→Ngọ, tức giờ Ngọ đứng sau giờ Tý đúng 6 vị trí):</p>
+<table>
+<thead>
+<tr>
+<th>Giờ Chi</th>
+<th style="text-align: center;">Tý</th>
+<th style="text-align: center;">Sửu</th>
+<th style="text-align: center;">Dần</th>
+<th style="text-align: center;">Mão</th>
+<th style="text-align: center;">Thìn</th>
+<th style="text-align: center;">Tỵ</th>
+<th style="text-align: center;"><strong>Ngọ</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Can (đếm tiếp từ Mậu)</td>
+<td style="text-align: center;">Mậu</td>
+<td style="text-align: center;">Kỷ</td>
+<td style="text-align: center;">Canh</td>
+<td style="text-align: center;">Tân</td>
+<td style="text-align: center;">Nhâm</td>
+<td style="text-align: center;">Quý</td>
+<td style="text-align: center;"><strong>Giáp</strong></td>
+</tr>
+</tbody>
+</table>
+<p>→ <strong>Giờ Ngọ ngày Tân Hợi = giờ Giáp Ngọ (甲午)</strong>.</p>
+<p><em>(Kiểm tra nhanh bằng công thức mod: Can Mậu có số thứ tự 5 (1-based); đếm tiến 6 bước: (5−1+6) mod 10 + 1 = 10 mod 10 + 1 = 0+1 = 1 → Can số 1 = Giáp. Khớp kết quả đếm tay ở trên.)</em></p>
+<p><a id="buoc-5-tong-hop-ket-qua-vi-du"></a></p>
+<h3>Bước 5 — Tổng hợp kết quả ví dụ</h3>
+<table>
+<thead>
+<tr>
+<th>Thành phần</th>
+<th>Kết quả</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ngày dương lịch</td>
+<td>Thứ Tư, 05/08/2026</td>
+</tr>
+<tr>
+<td>Ngày âm lịch</td>
+<td>23/6 (năm Bính Ngọ)</td>
+</tr>
+<tr>
+<td>Can Chi Ngày</td>
+<td><strong>Tân Hợi</strong> (Kim – Thủy)</td>
+</tr>
+<tr>
+<td>Tiết khí hiện hành</td>
+<td><strong>Đại Thử</strong> (23/7 – 07/8/2026)</td>
+</tr>
+<tr>
+<td>Giờ chiêm</td>
+<td>Giờ Ngọ (11:00 – 12:59)</td>
+</tr>
+<tr>
+<td>Can Chi Giờ</td>
+<td><strong>Giáp Ngọ</strong> (Mộc – Hỏa)</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<p><a id="4-loi-thuong-gap-cach-tranh"></a></p>
+<h2>4. Lỗi thường gặp &amp; cách tránh</h2>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">#</th>
+<th>Lỗi thường gặp</th>
+<th>Vì sao xảy ra</th>
+<th>Cách tránh</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">1</td>
+<td>Nhầm hành của Địa Chi Thìn/Tuất/Sửu/Mùi — tưởng chúng cùng hành với 2 Chi cùng "mùa" (ví dụ tưởng Thìn là Mộc vì đứng cạnh Dần Mão)</td>
+<td>Học vẹt theo nhóm mùa mà không nhớ quy tắc "4 chi cuối mùa luôn là Thổ"</td>
+<td>Học đúng thứ tự: chỉ 2 Chi <strong>đầu và giữa</strong> mỗi mùa (Dần Mão, Tỵ Ngọ, Thân Dậu, Hợi Tý) mang hành của mùa đó; 4 Chi <strong>cuối mùa</strong> (Thìn Tuất Sửu Mùi) luôn là Thổ, không ngoại lệ</td>
+</tr>
+<tr>
+<td style="text-align: center;">2</td>
+<td>Nhầm phương vị Bát Quái Tiên Thiên với Hậu Thiên (ví dụ nhớ nhầm Càn ở Nam vì lẫn sang bảng Tiên Thiên)</td>
+<td>Hai bảng phương vị khác nhau hoàn toàn, nhiều tài liệu không ghi rõ đang nói bảng nào</td>
+<td>Luôn hỏi rõ "đây là Tiên Thiên hay Hậu Thiên" trước khi dùng; Lục Nhâm dùng <strong>Hậu Thiên</strong></td>
+</tr>
+<tr>
+<td style="text-align: center;">3</td>
+<td>Đọc sai chiều Nam–Bắc khi tra hình vẽ Bát Quái cổ (vì hình vẽ truyền thống để Nam ở trên)</td>
+<td>Quen mắt với bản đồ hiện đại (Bắc luôn ở trên)</td>
+<td>Luôn xác nhận quy ước của hình trước khi đọc; ưu tiên nhớ bảng chữ (không phụ thuộc hình)</td>
+</tr>
+<tr>
+<td style="text-align: center;">4</td>
+<td>Tính sai Can Chi Ngày khi thời điểm gần nửa đêm (23:00–23:59), do không rõ tính vào ngày cũ hay ngày mới</td>
+<td>Giờ Tý bắc cầu qua điểm đổi ngày dương lịch, và các trường phái xử lý khác nhau (xem mục 5)</td>
+<td>Xác định rõ mình theo trường phái nào <strong>trước khi tính</strong>, ghi chú lại lựa chọn này để nhất quán xuyên suốt quá trình học/hành nghề</td>
+</tr>
+<tr>
+<td style="text-align: center;">5</td>
+<td>Nhầm chiều đếm khi suy Can Chi Giờ — đếm lùi thay vì đếm tiến, hoặc quên giờ Tý là điểm khởi đầu</td>
+<td>Thao tác đếm tuần tự dễ nhầm khi làm nhanh, đặc biệt lúc mới luyện tập</td>
+<td>Luôn viết ra đủ chuỗi 12 Chi kèm Can tương ứng như Bước 4 trong ví dụ, không đếm nhẩm trong đầu khi chưa thành thạo</td>
+</tr>
+<tr>
+<td style="text-align: center;">6</td>
+<td>Nhầm Can Chi của <strong>Ngày</strong> với Can Chi của <strong>Năm hoặc Tháng</strong> khi tra lịch vạn niên (một trang lịch thường hiển thị cả 3: Năm - Tháng - Ngày cạnh nhau)</td>
+<td>Đọc lướt, lấy nhầm dòng</td>
+<td>Luôn xác định rõ mình cần lấy đúng dòng "Ngày" (Nhật Can Chi) — đây là dữ liệu duy nhất cần cho việc dựng Tứ Khóa ở Giai đoạn 1</td>
+</tr>
+<tr>
+<td style="text-align: center;">7</td>
+<td>Lấy tiết khí theo <strong>ngày</strong> thay vì theo <strong>giờ/phút chính xác</strong> khi ngày chiêm quẻ trùng đúng ngày chuyển tiết khí</td>
+<td>Bảng tiết khí phổ thông chỉ ghi "ngày", trong khi thời điểm chuyển tiết thực tế là một giờ/phút cụ thể trong ngày đó</td>
+<td>Khi ngày chiêm quẻ là đúng ngày có tiết khí chuyển giao, phải tra lịch vạn niên ghi rõ giờ/phút chuyển tiết, so với giờ chiêm quẻ thực tế để xác định đang thuộc tiết khí cũ hay mới</td>
+</tr>
+<tr>
+<td style="text-align: center;">8</td>
+<td>Cho rằng giờ hành chính trên đồng hồ luôn đúng là giờ chiêm mà không cân nhắc sai số Mặt Trời thực</td>
+<td>Đa số tài liệu phổ thông bỏ qua chi tiết này vì sai số nhỏ</td>
+<td>Chỉ cần lưu ý khi thời điểm chiêm quẻ nằm <strong>sát ranh giới 2 khung giờ Chi</strong> (trong vòng ±30 phút quanh mốc chẵn giờ lẻ) — khi đó nên hỏi lại người chiêm quẻ giờ chính xác hơn hoặc thận trọng khi luận</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<p><a id="5-bang-doi-chieu-truong-phai"></a></p>
+<h2>5. Bảng đối chiếu trường phái</h2>
+<p>Giai đoạn 0 là phần "nền toán học/lịch pháp", nên phần lớn nội dung là <strong>cốt lõi bất biến</strong> (bảng Can Chi, Ngũ Hành, công thức Julian Day đều là quy ước toán học/thiên văn thống nhất, không có "trường phái" khác nhau thật sự). Tuy nhiên có một số điểm áp dụng thực hành <strong>có khác biệt ghi nhận được giữa các nguồn</strong>:</p>
+<table>
+<thead>
+<tr>
+<th>Điểm khác biệt</th>
+<th>Quan điểm A</th>
+<th>Quan điểm B</th>
+<th>Ghi chú</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Giờ Tý (23:00–00:59) tính vào ngày nào khi tính Can Chi Ngày</td>
+<td><strong>"Tý muộn/Dạ Tý"</strong>: toàn bộ giờ Tý (23:00–00:59) được tính là giờ đầu tiên của <strong>ngày hôm sau</strong> — cách này được nhiều phần mềm lập trình tự động (kể cả một số công cụ lập lá số Tử Vi phổ biến) áp dụng vì đơn giản hóa: ngày đổi đúng lúc 23:00</td>
+<td><strong>"Tý sớm/muộn tách đôi"</strong>: chia đôi giờ Tý — khoảng 23:00–23:59 ("Tý sớm/Tảo Tý") vẫn tính vào <strong>ngày hôm trước</strong>, chỉ khoảng 00:00–00:59 ("Tý muộn") mới sang <strong>ngày hôm sau</strong>, đúng theo thời điểm đổi ngày dương lịch thực tế lúc 00:00</td>
+<td>Một số sách cổ (như chú giải trong <em>Tử Vi Đẩu Số</em> của Vân Đằng Thái Thứ Lang) dùng quan điểm B; nhiều công cụ tự động online lại mặc định quan điểm A. <strong>Chưa tìm thấy tài liệu Lục Nhâm chuyên biệt nêu rõ lập trường của môn này riêng</strong> — người học nên hỏi rõ quy ước của người/nguồn mình theo học và giữ nhất quán</td>
+</tr>
+<tr>
+<td>Có hiệu chỉnh giờ Mặt Trời thực (theo kinh độ địa phương + phương trình thời gian) khi xác định giờ chiêm hay không</td>
+<td><strong>Không hiệu chỉnh</strong>: dùng thẳng giờ hành chính (múi giờ quốc gia) chia đều 12 khung 2 tiếng — đây là cách phổ biến trong thực hành đại trà</td>
+<td><strong>Có hiệu chỉnh</strong>: quy đổi sang giờ Mặt Trời thực tại đúng kinh độ nơi chiêm quẻ trước khi xác định giờ Chi — cách này gần với cách tính giờ sinh trong Tứ Trụ/Bát Tự chuyên sâu</td>
+<td>Sai số giữa 2 cách thường dưới 45 phút ở Việt Nam, hiếm khi đổi khung giờ Chi trừ khi thời điểm sát ranh giới 2 giờ — <strong>mức độ phổ biến của quan điểm B trong riêng giới Lục Nhâm chưa được xác minh qua nguồn chuyên biệt, cần đối chiếu thêm</strong></td>
+</tr>
+<tr>
+<td>Có dùng Tiên Thiên Bát Quái ở bất kỳ khâu nào của Lục Nhâm hay không</td>
+<td><strong>Không dùng</strong> — Lục Nhâm chỉ dùng Hậu Thiên Bát Quái (đây là quan điểm chiếm đa số áp đảo trong các nguồn đã tra cứu)</td>
+<td>—</td>
+<td>Không tìm thấy nguồn nào cho rằng Lục Nhâm dùng Tiên Thiên Bát Quái; mục này liệt kê để đầy đủ, không phải điểm tranh cãi thật sự</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<p><a id="6-bai-tap-thuc-hanh"></a></p>
+<h2>6. Bài tập thực hành</h2>
+<p>Làm theo đúng thứ tự — độ khó tăng dần. Cố gắng <strong>không tra bảng</strong> cho các bài 1–5, chỉ dùng bảng để tự đối chiếu sau khi làm.</p>
+<p><strong>Bài 1.</strong> Đọc ngay (không tra) Âm/Dương và Ngũ Hành của 4 Thiên Can: <strong>Đinh, Tân, Mậu, Quý</strong>.</p>
+<details class="ex-answer"><summary>Xem đáp án</summary><div class="ex-answer-body">
+<p><strong>Bài 1.</strong> Đinh = Âm, Hỏa. Tân = Âm, Kim. Mậu = Dương, Thổ. Quý = Âm, Thủy.</p>
+</div></details>
+<p><strong>Bài 2.</strong> Đọc ngay (không tra) Âm/Dương và Ngũ Hành của 4 Địa Chi: <strong>Thìn, Dậu, Tỵ, Sửu</strong>.</p>
+<details class="ex-answer"><summary>Xem đáp án</summary><div class="ex-answer-body">
+<p><strong>Bài 2.</strong> Thìn = Dương, Thổ. Dậu = Âm, Kim. Tỵ = Âm, Hỏa. Sửu = Âm, Thổ.</p>
+</div></details>
+<p><strong>Bài 3.</strong> Điền vào chỗ trống chuỗi tương sinh: Mộc sinh ___ ; ___ sinh Thổ ; Thổ sinh ___ ; Kim sinh ___ ; ___ sinh Mộc.</p>
+<details class="ex-answer"><summary>Xem đáp án</summary><div class="ex-answer-body">
+<p><strong>Bài 3.</strong> Mộc sinh <strong>Hỏa</strong> ; <strong>Hỏa</strong> sinh Thổ ; Thổ sinh <strong>Kim</strong> ; Kim sinh <strong>Thủy</strong> ; <strong>Thủy</strong> sinh Mộc.</p>
+</div></details>
+<p><strong>Bài 4.</strong> Cho biết hành nào khắc hành nào trong 5 cặp sau (chỉ ghi chiều khắc đúng): Thổ–Thủy, Hỏa–Kim, Kim–Mộc, Thủy–Hỏa, Mộc–Thổ.</p>
+<details class="ex-answer"><summary>Xem đáp án</summary><div class="ex-answer-body">
+<p><strong>Bài 4.</strong> Thổ khắc Thủy. Hỏa khắc Kim. Kim khắc Mộc. Thủy khắc Hỏa. Mộc khắc Thổ.</p>
+</div></details>
+<p><strong>Bài 5.</strong> Đọc ngay (không tra) phương vị Hậu Thiên Bát Quái và Ngũ Hành của 4 quái: <strong>Tốn, Cấn, Đoài, Khôn</strong>.</p>
+<details class="ex-answer"><summary>Xem đáp án</summary><div class="ex-answer-body">
+<p><strong>Bài 5.</strong> Tốn = Đông Nam, Mộc. Cấn = Đông Bắc, Thổ. Đoài = Tây, Kim. Khôn = Tây Nam, Thổ.</p>
+</div></details>
+<p><strong>Bài 6.</strong> Biết ngày 05/08/2026 là ngày <strong>Tân Hợi</strong> (kết quả ở mục 3). Dùng Phương pháp A (đếm từ mốc), hãy tự tính Can Chi của ngày <strong>20/10/2026</strong>.</p>
+<details class="ex-answer"><summary>Xem đáp án</summary><div class="ex-answer-body">
+<p><strong>Bài 6.</strong> Số ngày chênh lệch từ 05/08 đến 20/10/2026: tháng 8 còn lại 26 ngày (31−5) + tháng 9 (30 ngày) + 20 ngày của tháng 10 = <strong>76 ngày</strong>. Từ Tân Hợi, tiến 76 vị trí: 76 mod 10 = 6 → Can tiến 6 bước từ Tân: Tân→Nhâm→Quý→Giáp→Ất→Bính→<strong>Đinh</strong>. 76 mod 12 = 4 → Chi tiến 4 bước từ Hợi: Hợi→Tý→Sửu→Dần→<strong>Mão</strong>. → <strong>Ngày 20/10/2026 = Đinh Mão</strong> (đã đối chiếu khớp với lịch vạn niên).</p>
+</div></details>
+<p><strong>Bài 7.</strong> Cũng dùng mốc 05/08/2026 = Tân Hợi, hãy tự tính Can Chi của ngày <strong>25/12/2026</strong>.</p>
+<details class="ex-answer"><summary>Xem đáp án</summary><div class="ex-answer-body">
+<p><strong>Bài 7.</strong> Số ngày chênh lệch từ 05/08 đến 25/12/2026: 26 (còn lại của T8) + 30 (T9) + 31 (T10) + 30 (T11) + 25 (của T12) = <strong>142 ngày</strong>. 142 mod 10 = 2 → Can tiến 2 bước từ Tân: Tân→Nhâm→<strong>Quý</strong>. 142 mod 12 = 10 → Chi tiến 10 bước từ Hợi: Hợi→Tý→Sửu→Dần→Mão→Thìn→Tỵ→Ngọ→Mùi→Thân→<strong>Dậu</strong>. → <strong>Ngày 25/12/2026 = Quý Dậu</strong> (đã đối chiếu khớp với lịch vạn niên).</p>
+</div></details>
+<p><strong>Bài 8.</strong> Cho biết ngày 01/01/2027 có số ngày Julius N = 2.461.407. Dùng Phương pháp B (công thức mod 10 / mod 12), hãy tính Can Chi của ngày này. Sau đó đối chiếu với kết quả suy ra được nếu dùng Phương pháp A từ mốc 05/08/2026 (chênh lệch 149 ngày) — hai cách phải cho cùng một đáp số.</p>
+<details class="ex-answer"><summary>Xem đáp án</summary><div class="ex-answer-body">
+<p><strong>Bài 8.</strong> Can: (2.461.407+9) mod 10 = 2.461.416 mod 10 = 6 → dư 6 = <strong>Canh</strong>. Chi: (2.461.407+1) mod 12 = 2.461.408 mod 12 = 4 → dư 4 = <strong>Thìn</strong>. → <strong>01/01/2027 = Canh Thìn</strong>. Đối chiếu Phương pháp A: từ 05/08/2026 (Tân Hợi) đến 01/01/2027 là 149 ngày; 149 mod 10 = 9 → Tân tiến 9 bước = Canh (Tân→Nhâm→Quý→Giáp→Ất→Bính→Đinh→Mậu→Kỷ→<strong>Canh</strong>, đếm 9 bước); 149 mod 12 = 5 → Hợi tiến 5 bước = Thìn (Hợi→Tý→Sửu→Dần→Mão→<strong>Thìn</strong>). Hai phương pháp khớp nhau: <strong>Canh Thìn</strong> (đã đối chiếu khớp với lịch vạn niên).</p>
+</div></details>
+<p><strong>Bài 9.</strong> Cho một ngày có Can Ngày là <strong>Canh</strong>. Dùng quy tắc Ngũ Thử Độn, hãy tính Can Chi của <strong>giờ Dậu</strong> (17:00–18:59) trong ngày đó.</p>
+<details class="ex-answer"><summary>Xem đáp án</summary><div class="ex-answer-body">
+<p><strong>Bài 9.</strong> Canh thuộc nhóm "Ất hoặc Canh" → giờ Tý = <strong>Bính</strong> Tý. Đếm tiến từ Tý đến Dậu là 9 bước (Tý→Sửu→Dần→Mão→Thìn→Tỵ→Ngọ→Mùi→Thân→Dậu). Can tiến 9 bước từ Bính: Bính→Đinh→Mậu→Kỷ→Canh→Tân→Nhâm→Quý→Giáp→<strong>Ất</strong>. → <strong>Giờ Dậu = Ất Dậu</strong>.</p>
+</div></details>
+<p><strong>Bài 10 (bài tổng hợp).</strong> Cho ngày dương lịch <strong>25/12/2026</strong>, giờ chiêm là <strong>giờ Sửu</strong> (01:00–02:59).
+a) Tính Can Chi Ngày (có thể dùng lại kết quả Bài 7 nếu đã làm đúng).
+b) Xác định tiết khí hiện hành tại ngày này (biết Đông Chí năm 2026 rơi vào khoảng 21–22/12, Tiểu Hàn khoảng 5–6/1/2027).
+c) Tính Can Chi Giờ cho giờ Sửu bằng Ngũ Thử Độn.</p>
+<details class="ex-answer"><summary>Xem đáp án</summary><div class="ex-answer-body">
+<p><strong>Bài 10.</strong>
+a) Theo Bài 7: <strong>Ngày 25/12/2026 = Quý Dậu</strong>.
+b) Đông Chí 2026 (~21–22/12) đã qua, Tiểu Hàn 2027 (~5–6/1) chưa tới → <strong>tiết khí hiện hành là Đông Chí</strong>.
+c) Quý thuộc nhóm "Mậu hoặc Quý" → giờ Tý = <strong>Nhâm</strong> Tý. Đếm tiến 1 bước đến giờ Sửu: Nhâm→<strong>Quý</strong>. Chi tiến 1 bước: Tý→Sửu. → <strong>Giờ Sửu = Quý Sửu</strong>.</p>
+</div></details>
+<hr />
+<p><a id="7-tieu-chi-hoan-thanh-giai-doan-0-checklist-tu-cham"></a></p>
+<h2>7. Tiêu chí hoàn thành Giai đoạn 0 (checklist tự chấm)</h2>
+<p>Giáo trình gốc quy định: <em>"Bạn có thể tính ngay Can Chi của ngày hôm nay, nói ngay Ngũ Hành và Âm Dương của bất kỳ Can/Chi nào được hỏi, trong vòng 3 giây, không cần suy nghĩ."</em> Diễn giải thành checklist cụ thể — tự đánh dấu ✅ cho từng dòng, chỉ chuyển sang Giai đoạn 1 khi <strong>toàn bộ</strong> các dòng đều đạt:</p>
+<ul>
+<li>[ ] Đọc thuộc lòng liền mạch 10 Thiên Can theo đúng thứ tự, không vấp, không cần nhìn bảng.</li>
+<li>[ ] Đọc thuộc lòng liền mạch 12 Địa Chi theo đúng thứ tự, không vấp, không cần nhìn bảng.</li>
+<li>[ ] Với bất kỳ Can nào được hỏi ngẫu nhiên (không theo thứ tự), trả lời đúng Âm/Dương và Ngũ Hành trong vòng 3 giây.</li>
+<li>[ ] Với bất kỳ Chi nào được hỏi ngẫu nhiên, trả lời đúng Âm/Dương và Ngũ Hành trong vòng 3 giây — <strong>đặc biệt không nhầm nhóm Thìn Tuất Sửu Mùi (đều là Thổ)</strong>.</li>
+<li>[ ] Với bất kỳ 2 hành nào được hỏi, trả lời ngay được có sinh/khắc nhau hay không, và nếu có thì chiều nào khắc/sinh chiều nào.</li>
+<li>[ ] Đọc đúng phương vị Hậu Thiên Bát Quái của cả 8 quái mà không nhầm sang Tiên Thiên.</li>
+<li>[ ] Tự tính được Can Chi của ngày hôm nay (ngày thực tế lúc làm bài tập) bằng ít nhất 1 trong 2 phương pháp đã học, và đối chiếu đúng với lịch vạn niên.</li>
+<li>[ ] Tự tra và xác định đúng tiết khí hiện hành của ngày hôm nay.</li>
+<li>[ ] Cho một Can Ngày bất kỳ, tự suy ra đúng Can Chi của bất kỳ giờ chiêm nào trong ngày đó bằng Ngũ Thử Độn, không tra bảng có sẵn (được phép tra lại bảng khởi Can giờ Tý nếu chưa thuộc, nhưng phần đếm tiếp phải tự làm).</li>
+<li>[ ] Phân biệt được giờ chiêm và giờ hành chính, quy đổi đúng một thời điểm đồng hồ bất kỳ sang giờ Chi tương ứng.</li>
+<li>[ ] Làm đúng ít nhất 8/10 bài tập ở mục 6 mà không cần xem đáp án trước.</li>
+</ul>
+<p>Nếu còn mục nào chưa đạt, <strong>quay lại đúng phần tương ứng trong mục 2, luyện thêm 1–2 ngày rồi tự kiểm tra lại</strong> — đừng chuyển sang Giai đoạn 1 khi còn thao tác nào phải "dừng lại suy nghĩ", vì Giai đoạn 1 (dựng Địa Bàn – Thiên Bàn) đòi hỏi thực hiện liên tục hàng chục thao tác Can Chi/Ngũ Hành trong một lần dựng bàn.</p>
